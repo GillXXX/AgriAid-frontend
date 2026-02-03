@@ -1,0 +1,19 @@
+.dashboard-bg {
+  background-color: #0b0f3f; /* Matches Landing Page dark navy */
+  color: #ffffff;
+  min-height: 100vh;
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-custom {
+  border-radius: 1rem;
+  box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.3);
+}
+
+.card-light {
+  background-color: #1a1f6e; /* Slightly lighter for contrast */
+  color: #ffffff;
+}

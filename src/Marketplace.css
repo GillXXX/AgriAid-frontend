@@ -1,0 +1,44 @@
+/* src/Marketplace.css */
+.marketplace-page {
+  background: linear-gradient(to bottom right, #0a0a23, #1a1a40);
+}
+
+.product-card {
+  background-color: #11112b;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+.product-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.6);
+}
+
+.product-card .card-title {
+  color: #fff;
+}
+
+.product-card .card-text {
+  color: #c5c5c5;
+}
+
+.btn-warning {
+  border-radius: 30px;
+  transition: all 0.3s ease;
+}
+
+.btn-warning:hover {
+  background-color: #e0a800;
+  transform: scale(1.05);
+}
+
+.card-text.text-info {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
